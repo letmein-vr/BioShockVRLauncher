@@ -18,6 +18,11 @@ It only writes the settings you changed, so comments, weapon grip tuning and eve
 they are. Resolution, field of view and texture filtering are also written to the game's own `Bioshock.ini`, as the mod's
 setup does. Settings are locked while the game is running.
 
+## Download
+
+Get `BioShock.VR.exe` from the [latest release](https://github.com/letmein-vr/BioShockVRLauncher/releases/latest) and run it from
+any folder. There is nothing to install.
+
 ## You need
 
 - BioShock Remastered on Steam, started at least once
