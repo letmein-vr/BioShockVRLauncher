@@ -1,0 +1,4 @@
+/build/
+/dist/
+# Generated from your own Steam files by tools/make_assets.ps1 (2K artwork, not ours to publish)
+/assets/
